@@ -1,0 +1,16 @@
+{
+  "generator-ui5-project": {
+    "namespaceUI5": "playout",
+    "projectName": "playout1",
+    "uimoduleName": "playoutui",
+    "enableFPM": false,
+    "platform": "Static webserver",
+    "ui5Libs": "Content delivery network (SAPUI5)",
+    "newDir": false,
+    "initRepo": false,
+    "projectId": "playout.playout1",
+    "uimodules": [
+      "playoutui"
+    ]
+  }
+}

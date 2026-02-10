@@ -1,0 +1,17 @@
+{
+    "name": "playout.playout1",
+    "scripts": {
+        "build": "mbt build --mtar playout.playout1.mtar",
+        "build:workspaces": "npm run build --workspaces --if-present",
+        "deploy": "cf deploy mta_archives/playout.playout1.mtar --retries 0",
+        "lint": "npm run lint --workspaces --if-present",
+        "ui5lint": "npm run ui5lint --workspaces --if-present",
+        "start:playoutui": "npm start --workspace playoutui"
+    },
+    "dependencies": {
+        "mbt": "^1"
+    },
+    "workspaces": [
+        "playoutui"
+    ]
+}
